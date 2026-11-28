@@ -148,6 +148,3 @@ curl -X POST http://localhost:8000/eval/run
 
 > 说明：500 条意图评测用例为本地自建数据集，仓库内置 41 条示例用例与 5 组对话用例，可直接运行 `POST /eval/run` 复现评测流程；完整用例集与基线报告未随开源仓库公开。
 
-## License
-
-MIT
